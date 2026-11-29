@@ -140,6 +140,7 @@ export const makerRules: MakerRule[] = [
       "A new transmitter can be programmed to the vehicle when there are two recognized transmitters. The vehicle must be off and every transmitter, old and new, must be with you.",
       "If two recognized transmitters are not available, the manual gives a second procedure that takes about 30 minutes. It is not available in Canada.",
       "Both procedures include turning a transmitter's key to the unlock position in the driver's door lock five times within 10 seconds. Each vehicle can have up to eight transmitters, and a lost or stolen one can be bought and programmed through a dealer.",
+      "The key code is stamped on the key number plate and can be used to make new keys at any dealer. Store it in a safe place outside the vehicle.",
     ],
     sourceKeys: ["chevroletTrax"],
   },
@@ -201,7 +202,7 @@ export const haveReady: Array<{ item: string; why: string }> = [
   },
   {
     item: "The key number tag or plate, if you kept it",
-    why: "Honda and Nissan both use the key number to make a replacement.",
+    why: "Honda, Nissan and the 2025 Chevrolet Trax manual each say the key number is used to make a new key.",
   },
   {
     item: "Where the new fob came from",
@@ -279,7 +280,7 @@ export const faqs = [
   {
     question: "I lost every key. What now?",
     answer:
-      "Carfax says that for a lost smart key you will likely need the car towed to a dealership and proof of ownership. Look for the key number tag or plate: Honda and Nissan both use it to make a replacement. Call RoadZone Plus with the year, make and model, and the team will tell you honestly whether it can help or a dealer or locksmith is the better route.",
+      "Carfax says that for a lost smart key you will likely need the car towed to a dealership and proof of ownership. Look for the key number tag or plate: Honda, Nissan and the 2025 Chevrolet Trax manual each say it is used to make a new key. Call RoadZone Plus with the year, make and model, and the team will tell you honestly whether it can help or a dealer or locksmith is the better route.",
   },
   {
     question: "Is smart key programming available in Orlando 24/7?",
