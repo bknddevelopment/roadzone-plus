@@ -1,26 +1,24 @@
 import type { Metadata } from "next";
-import { FocusedRoadsidePage } from "@/components/FocusedRoadsidePage";
-import { focusedPages } from "@/data/focusedPages";
-
-const page = focusedPages.carLockout;
+import { LockoutGuidePage } from "./LockoutGuidePage";
+import { lockoutGuide } from "./content";
 
 export const metadata: Metadata = {
-  title: page.title,
-  description: page.description,
+  title: lockoutGuide.title,
+  description: lockoutGuide.description,
   alternates: {
-    canonical: page.href,
+    canonical: lockoutGuide.href,
   },
   openGraph: {
-    title: page.title,
-    description: page.description,
-    url: page.href,
+    title: lockoutGuide.title,
+    description: lockoutGuide.description,
+    url: lockoutGuide.href,
   },
   twitter: {
-    title: page.title,
-    description: page.description,
+    title: lockoutGuide.title,
+    description: lockoutGuide.description,
   },
 };
 
 export default function CarLockoutServiceOrlandoPage() {
-  return <FocusedRoadsidePage page={page} />;
+  return <LockoutGuidePage />;
 }
