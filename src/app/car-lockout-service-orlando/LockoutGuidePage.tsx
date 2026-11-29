@@ -225,7 +225,7 @@ export function LockoutGuidePage() {
                 {row.link ? (
                   <Link
                     href={row.link.href}
-                    className="mt-4 inline-flex text-sm font-black text-white underline decoration-white/30 underline-offset-2 hover:text-red-200"
+                    className="mt-2 inline-flex min-h-11 items-center text-sm font-black text-white underline decoration-white/30 underline-offset-2 hover:text-red-200"
                   >
                     {row.link.label}
                   </Link>
