@@ -28,6 +28,7 @@ const kissimmeeJumpStartLastModified = new Date("2026-11-24T00:00:00.000Z");
 const rentalLockoutLastModified = new Date("2026-11-26T00:00:00.000Z");
 const flatTireI4LastModified = new Date("2026-11-26T00:00:00.000Z");
 const internationalDriveLastModified = new Date("2026-11-27T00:00:00.000Z");
+const carLockoutGuideLastModified = new Date("2026-11-29T00:00:00.000Z");
 const areaLastModified: Record<string, Date> = {
   kissimmee: new Date("2026-11-22T00:00:00.000Z"),
   sanford: new Date("2026-11-22T00:00:00.000Z"),
@@ -98,7 +99,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
                                       ? flatTireI4LastModified
                                       : path === "/international-drive-roadside-assistance"
                                         ? internationalDriveLastModified
-                                        : undefined,
+                                        : path === "/car-lockout-service-orlando"
+                                          ? carLockoutGuideLastModified
+                                          : undefined,
     changeFrequency: "weekly" as const,
     priority: path === "" ? 1 : 0.8,
   }));
