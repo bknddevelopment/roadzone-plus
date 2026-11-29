@@ -149,7 +149,7 @@ export function LockoutGuidePage() {
               <p className="text-sm font-black uppercase text-white/48">Lockouts, 24 hours</p>
               <a
                 href={site.phoneHref}
-                className="mt-3 flex items-center gap-3 text-2xl font-black text-white"
+                className="mt-3 flex min-h-11 items-center gap-3 text-2xl font-black text-white"
                 data-call-cta="lockout-guide-aside"
               >
                 <PhoneCall aria-hidden="true" size={22} />
