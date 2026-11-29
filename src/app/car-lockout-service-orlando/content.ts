@@ -71,7 +71,7 @@ export const whoToCall: WhoToCall[] = [
     situation: "A child, pet or vulnerable person is inside",
     action: "Call 911 first",
     detail:
-      "Florida's highway safety department says heatstroke in a vehicle can occur when it is as low as 57 degrees outside. Florida law (section 768.139) protects a person who enters a locked car to remove a vulnerable person or a domestic animal from civil liability for the damage, if that person believes they are in imminent danger, makes sure 911 or law enforcement is called before entering or immediately after, uses no more force than necessary, and stays with them nearby until first responders arrive.",
+      "Florida's highway safety department says heatstroke in a vehicle can occur when it is as low as 57 degrees outside. Florida law (section 768.139) protects a person who enters a car to remove a vulnerable person or a domestic animal from civil liability for damage to the car if that person meets all five of its conditions: they find the car is locked or there is no other reasonable way out, believe in good faith that the person or animal is in imminent danger of harm, make sure law enforcement is notified or 911 is called before entering or immediately after, use no more force than necessary, and stay with the person or animal in a safe place near the car until law enforcement or another first responder arrives.",
     sourceKeys: ["flhsmv", "flStatute"],
   },
   {
@@ -107,14 +107,14 @@ export const whoToCall: WhoToCall[] = [
     situation: "You are on an expressway shoulder",
     action: "Get safe first, then call",
     detail:
-      "On a patrolled Florida expressway you can dial *347 (FHP) to request a Road Ranger, and FDOT says motorists are not charged for the service. FDOT describes the patrol as limited no-cost highway assistance, so tell the dispatcher it is a lockout. Wait well away from traffic.",
+      "On a Florida highway you can dial *347 (FHP) on your cell phone to request a Road Ranger. FDOT says motorists are not charged for the service and that availability varies throughout the state. It describes the patrol as limited no-cost highway assistance, so tell the dispatcher it is a lockout. Wait well away from traffic.",
     sourceKeys: ["fdotFaq"],
   },
   {
     situation: "No cover, or you just want it done",
     action: "Call RoadZone Plus, 24 hours",
     detail:
-      "RoadZone Plus handles auto lockouts for most common passenger vehicles across Orlando and Central Florida, with a damage-conscious entry approach and no membership needed. The price is confirmed on the call, before anyone heads out.",
+      "RoadZone Plus handles auto lockouts for most common passenger vehicles across Orlando and Central Florida, with a damage-conscious entry approach and no membership needed. The price is confirmed on the call.",
     sourceKeys: [],
   },
 ];
@@ -123,7 +123,7 @@ export const callDetails = [
   {
     label: "Where the key is",
     detail:
-      "On the seat, in the trunk, in a bag, in the ignition with the engine running, or lost. A visible key and a lost key are different jobs.",
+      "On the seat, in the trunk, in a bag, in the ignition with the engine running, or lost. If it is lost rather than locked in, say so: a new key cut may need a specialty locksmith.",
   },
   {
     label: "Year, make, model and color",
@@ -133,7 +133,7 @@ export const callDetails = [
   {
     label: "Exactly where you are",
     detail:
-      "The hotel, store, garage level, parking row, apartment building or roadside landmark. Theme park and resort lots are large, so the row number matters.",
+      "The hotel, store, garage level, parking row, apartment building or roadside landmark. In a theme park or resort lot, give the lot name and the row.",
   },
   {
     label: "Whether it is a rental",
@@ -149,7 +149,7 @@ export const callDetails = [
 
 export const dontForce = {
   heading: "Why not break a window to get the keys?",
-  text: "Florida's rescue law covers entering a car to remove a vulnerable person or a domestic animal in danger. It does not cover getting your keys back, so a broken window for a lockout is your own repair bill. Prying the door or forcing the window can also damage the door, the glass or the lock. If nobody is inside, stop, step back and call.",
+  text: "Florida's rescue law is about entering a car to remove a vulnerable person or a domestic animal in imminent danger. Getting your own keys back is not what it covers, and a window broken for a lockout is a repair bill. Prying the door, forcing the window or yanking the handles can damage the door, the glass or the lock. If nobody is inside, stop, step back and call.",
   sourceKeys: ["flStatute"] as SourceKey[],
 };
 
@@ -210,12 +210,12 @@ export const faqs = [
   {
     question: "Can I break a car window in Florida to save a dog or child?",
     answer:
-      "Florida law (section 768.139) protects a person from civil liability for damage to the car when they enter it to remove a vulnerable person or a domestic animal, if they believe the person or animal is in imminent danger, make sure 911 or law enforcement is called before entering or immediately after, use no more force than necessary, and stay with them nearby until first responders arrive. Call 911 first.",
+      "Florida law (section 768.139) protects a person from civil liability for damage to the car when they enter it to remove a vulnerable person or a domestic animal and meet all five of its conditions: the car is locked or there is no other reasonable way out; they believe in good faith that the person or animal is in imminent danger of harm; law enforcement is notified or 911 is called before entering or immediately after; they use no more force than necessary; and they stay with the person or animal in a safe place near the car until law enforcement or another first responder arrives. Call 911 first.",
   },
   {
     question: "How hot does a locked car get in Orlando?",
     answer:
-      "The Florida Department of Highway Safety and Motor Vehicles says the inside of a vehicle can heat up by 20 degrees in just 10 minutes, even in the shade or with a window cracked, and that heatstroke in a vehicle can occur when it is as low as 57 degrees outside.",
+      "The Florida Department of Highway Safety and Motor Vehicles says Florida temperatures rise rapidly in minutes, even when a car is parked in the shade or has a window cracked, that the inside of a vehicle can heat up by 20 degrees in just 10 minutes, and that heatstroke in a vehicle can occur when it is as low as 57 degrees outside.",
   },
   {
     question: "Will RoadZone Plus ask me to prove the car is mine?",
