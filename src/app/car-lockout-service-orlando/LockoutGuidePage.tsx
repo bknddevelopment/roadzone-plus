@@ -265,18 +265,34 @@ export function LockoutGuidePage() {
 
       <section className="section border-y border-white/10 bg-panel" aria-labelledby="call-heading">
         <div className="container">
-          <div className="max-w-3xl">
-            <div className="eyebrow">
-              <PhoneCall aria-hidden="true" size={16} />
-              When you call RoadZone Plus
+          <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
+            <div className="max-w-3xl">
+              <div className="eyebrow">
+                <PhoneCall aria-hidden="true" size={16} />
+                When you call RoadZone Plus
+              </div>
+              <h2 id="call-heading" className="mt-5 text-4xl font-black text-white">
+                Five things to have ready.
+              </h2>
+              <p className="mt-5 text-base leading-8 text-white/66">
+                These details let the technician arrive prepared for your car and find you the
+                first time.
+              </p>
             </div>
-            <h2 id="call-heading" className="mt-5 text-4xl font-black text-white">
-              Five things to have ready.
-            </h2>
-            <p className="mt-5 text-base leading-8 text-white/66">
-              These details let the technician arrive prepared for your car and find you the first
-              time.
-            </p>
+            <figure>
+              <Image
+                src="/visuals/car-lockout-cost/car-key-with-remote-head.webp"
+                alt="A hand holding out a car key with a black remote head and a metal blade"
+                width={1200}
+                height={800}
+                loading="lazy"
+                sizes="(min-width: 1024px) 40vw, 100vw"
+                className="h-auto w-full rounded-md border border-white/10"
+              />
+              <figcaption className="mt-3 text-sm leading-6 text-white/56">
+                Say whether the key is locked inside or lost.
+              </figcaption>
+            </figure>
           </div>
 
           <dl className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
