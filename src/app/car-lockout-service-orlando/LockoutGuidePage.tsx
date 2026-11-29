@@ -168,7 +168,7 @@ export function LockoutGuidePage() {
               Before you call
             </div>
             <h2 id="first-heading" className="mt-5 text-4xl font-black text-white">
-              Four checks in the first two minutes.
+              Four checks to make first.
             </h2>
             <p className="mt-5 text-base leading-8 text-white/66">
               The first check decides everything else. The rest can save you the call.
