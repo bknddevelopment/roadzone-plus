@@ -20,8 +20,9 @@ const path = "/how-long-can-you-drive-on-a-spare-tire-orlando";
 const title = "How Long Can You Drive on a Spare Tire? Orlando Guide";
 const description =
   "A donut spare is good for about 50 miles at no more than 50 mph, per Goodyear. What that means on I-4 and Orlando toll roads, plus 24/7 spare installation.";
-const updatedIso = "2026-10-30";
-const updatedLabel = "October 30, 2026";
+const publishedIso = "2026-10-30";
+const updatedIso = "2026-11-29";
+const updatedLabel = "November 29, 2026";
 const heroImage = "/visuals/spare-tire/donut-spare-on-sedan.webp";
 const heroAlt =
   "An orange sedan parked at a curb with a small blue temporary donut spare fitted on its front wheel";
@@ -59,73 +60,73 @@ export const metadata: Metadata = {
 // prices, arrival times, towing or tire repair are claimed here.
 const sources = {
   goodyear: {
-    name: "Goodyear: Spare Tires, A Complete Guide (read October 30, 2026)",
+    name: "Goodyear: Spare Tires, A Complete Guide (read November 29, 2026)",
     short: "Goodyear",
     href: "https://www.goodyear.com/en-us/learn/spare-tire-guide",
-    note: "A donut tire is listed at about 50 miles and 50 mph, and compact spares are designed to take you about 50 to 70 miles; not recommended to exceed 50 mph; compact spares generally need 60 psi and can impair ABS, traction control and the speedometer; spares have a shelf life of about 6 to 10 years; run-flat tires are limited to 50 mph for up to 50 miles once deflated.",
+    note: "A donut tire is listed at about 50 miles and 50 mph, and compact spares are designed to take you about 50 to 70 miles, typically just far enough to reach a nearby service center; driving too long on a spare can lead to uneven wear and potential safety risks; full-size spares can go farther but still should not be treated as permanent replacements; not recommended to exceed 50 mph, and driving too fast can damage the spare and affect handling and braking; compact spares generally need 60 psi and can impair ABS, traction control and the speedometer; spares have a shelf life of about 6 to 10 years; run-flat tires are limited to 50 mph for up to 50 miles once deflated.",
   },
   michelin: {
-    name: "Michelin: Can I Drive On a Spare Tire? (read October 30, 2026)",
+    name: "Michelin: Can I Drive On a Spare Tire? (read November 29, 2026)",
     short: "Michelin",
     href: "https://www.michelinman.com/auto/auto-tips-and-advice/tires-101/driving-on-a-spare-tire",
-    note: "Do not exceed 50 mph on a compact spare; avoid highways where possible and, if you must, stay well under 50 mph in the right lane; check the spare's sidewall for its own limits; mobility kits will not fix sidewall damage or a blowout.",
+    note: "Do not exceed 50 mph on a compact spare; exceeding a spare's limits risks damage to the spare, the rim and potentially the vehicle; avoid highways where possible and, if you must, stay well under 50 mph in the right lane, because a donut at highway speeds risks tire failure, reduced control and handling imbalance in emergency braking; check the spare's sidewall for its own limits; mobility kits will not fix sidewall damage or a blowout.",
   },
   firestone: {
-    name: "Firestone Complete Auto Care: A Complete Guide to Spare Tires (read October 30, 2026)",
+    name: "Firestone Complete Auto Care: A Complete Guide to Spare Tires (read November 29, 2026)",
     short: "Firestone",
     href: "https://www.firestonecompleteautocare.com/tires/tire-info/maintenance/spare-tire-considerations/",
-    note: "Compact spares lack the tread depth to perform well in wet conditions; some trucks, performance vehicles and AWD or 4WD vehicles are not compatible with compact spares because their powertrains expect consistent tire diameters.",
+    note: "The general recommendation for a compact spare is to drive no more than 50 miles before you upgrade to a permanent full-size tire; compact spares lack the tread depth to perform well in wet conditions; some trucks, performance vehicles and AWD or 4WD vehicles are not compatible with compact spares because their powertrains expect consistent tire diameters.",
   },
   cooper: {
-    name: "Cooper Tires: The pros and cons of different spare tires (read October 30, 2026)",
+    name: "Cooper Tires: The pros and cons of different spare tires (read November 29, 2026)",
     short: "Cooper Tires",
     href: "https://www.coopertire.com/en_US/tire-education/tire-safety/spare-tires.html",
-    note: "A compact spare can affect ABS, traction control and the speedometer; once deflated, Cooper's run-flat guidance is no more than 55 mph for 50 miles.",
+    note: "A compact spare is designed for emergency use only, not for long periods, and can affect ABS, traction control and the speedometer; once deflated, Cooper's run-flat guidance is no more than 55 mph for 50 miles.",
   },
   nhtsa: {
-    name: "NHTSA: Tires, TireWise (read October 30, 2026)",
+    name: "NHTSA: Tires, TireWise (read November 29, 2026)",
     short: "NHTSA",
     href: "https://www.nhtsa.gov/vehicle-safety/tires",
-    note: "Check every tire, including the spare, once a month; some vehicle and tire makers recommend replacing tires six to 10 years old; the last four digits of the DOT number are the week and year made; tire aging is a greater concern in the southern Sun Belt; 511 deaths in tire-related crashes in 2024.",
+    note: "Check every tire, including the spare, once a month; a full-size spare should not be used as a replacement for worn tires, except in emergencies such as replacing a flat tire; some vehicle and tire makers recommend replacing tires six to 10 years old; the last four digits of the DOT number are the week and year made; tire aging is a greater concern in the southern Sun Belt; 511 deaths in tire-related crashes in 2024.",
   },
   aaa: {
-    name: "AAA Newsroom: Nearly One-Third of New Vehicles are Missing a Spare Tire (Orlando, October 18, 2017; read October 30, 2026)",
+    name: "AAA Newsroom: Nearly One-Third of New Vehicles are Missing a Spare Tire (Orlando, October 18, 2017; read November 29, 2026)",
     short: "AAA",
     href: "https://newsroom.aaa.com/2017/10/spare-aaa-finds-nearly-one-third-new-vehicles-missing-spare-tire/",
     note: "28 percent of 2017 model-year vehicles had no spare as standard; AAA helped more than 450,000 members with a flat and no spare in a year; nearly 20 percent of U.S. drivers do not know how to change a flat; inflator kits cannot fix sidewall damage or blowouts and last only four to eight years.",
   },
   toyota: {
-    name: "Toyota: 2026 Corolla Owner's Manual, If you have a flat tire (read October 30, 2026)",
+    name: "Toyota: 2026 Corolla Owner's Manual, If you have a flat tire (read November 29, 2026)",
     short: "Toyota owner's manual",
     href: "https://www.toyota.com/content/dam/toyota/owners/digital-owners-manual/en/om12w27u/chapter/ch07se020406.html",
-    note: "Do not continue driving with a flat tire; the compact spare is labeled TEMPORARY USE ONLY; it has no tire pressure warning valve, so its low pressure is not reported and a warning light that came on stays on after the change; the car sits lower on it; never use two compact spares at once or move one to another vehicle.",
+    note: "Do not continue driving with a flat tire; the compact spare is labeled TEMPORARY USE ONLY, is to be used temporarily and only in an emergency, and should be replaced with a standard tire as soon as possible; it has no tire pressure warning valve, so its low pressure is not reported and a warning light that came on stays on after the change; the car sits lower on it; never use two compact spares at once or move one to another vehicle.",
   },
   fs316183: {
-    name: "Florida Statutes 316.183, Unlawful speed (read October 30, 2026)",
+    name: "Florida Statutes 316.183, Unlawful speed (read November 29, 2026)",
     short: "Fla. Stat. 316.183",
     href: "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.183.html",
     note: "Minimum speed on interstates with at least four lanes is 40 mph, or 50 mph where the posted limit is 70; no driving so slowly that you impede traffic, except when reduced speed is necessary for safe operation.",
   },
   fs316187: {
-    name: "Florida Statutes 316.187, Establishment of state speed zones (read October 30, 2026)",
+    name: "Florida Statutes 316.187, Establishment of state speed zones (read November 29, 2026)",
     short: "Fla. Stat. 316.187",
     href: "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0316/Sections/0316.187.html",
     note: "The maximum allowable speed limit on limited access highways is 70 mph.",
   },
   tpRoadRangers: {
-    name: "Florida's Turnpike Enterprise: Road Rangers Safety Patrol (read October 30, 2026)",
+    name: "Florida's Turnpike Enterprise: Road Rangers Safety Patrol (read November 29, 2026)",
     short: "Florida's Turnpike, Road Rangers",
     href: "https://floridasturnpike.com/traveler-resources/safety-and-assistance/road-rangers-safety-patrol/",
     note: "Free help by dialing *347, including tire changes with the vehicle's spare; 24 hours a day on the Turnpike mainline (Milepost 0 to 308); 6 AM to 10 PM on the Turnpike-run sections of SR 417, SR 429 and SR 528.",
   },
   cfx: {
-    name: "Central Florida Expressway Authority: Roadside Assistance (read October 30, 2026)",
+    name: "Central Florida Expressway Authority: Roadside Assistance (read November 29, 2026)",
     short: "CFX Roadside Assistance",
     href: "https://www.cfxway.com/for-travelers/traveler-help-center/roadside-assistance/",
     note: "Road Rangers on SR 408, 417, 414, 429, 528 and 451 help more than 4,000 motorists a month with things like a flat tire change; hours 6:00 AM to 10:00 PM; dial *347.",
   },
   fdotFaq: {
-    name: "FDOT: Road Ranger Service Patrol, Frequently Asked Questions (read October 30, 2026)",
+    name: "FDOT: Road Ranger Service Patrol, Frequently Asked Questions (read November 29, 2026)",
     short: "FDOT Road Ranger FAQ",
     href: "https://www.fdot.gov/traffic/cvotim/tim/roadrangers/faq.htm",
     note: "Motorists are not charged; the patrol should locate you within 15 to 30 minutes unless held up by an emergency; stay inside your vehicle once out of traffic.",
@@ -178,6 +179,47 @@ const spareTypes: Array<{
     orlandoMove:
       "A sidewall cut or blowout is beyond any kit. Call before you try to drive.",
     cite: ["michelin", "aaa"],
+  },
+];
+
+// The questions drivers ask about going past a donut's limit. Every figure is
+// quoted from the tire maker, NHTSA or Toyota source named beside it, re-read
+// November 29, 2026. No maker on this page gives a compact spare a range past
+// 70 miles, so the page does not invent one.
+const pastLimit: Array<{
+  title: string;
+  text: string;
+  cite: SourceKey[];
+}> = [
+  {
+    title: "50 to 70 miles: what a donut is built for",
+    text: "Goodyear says compact spares are designed to take you about 50 to 70 miles, typically just far enough to reach a nearby service center. Firestone's general advice is no more than 50 miles before you switch to a permanent full-size tire.",
+    cite: ["goodyear", "firestone"],
+  },
+  {
+    title: "100 miles on a donut",
+    text: "That is twice Firestone's 50-mile advice and past the top of Goodyear's 50 to 70 mile range. Michelin says exceeding a spare's limits risks damage to the spare, the rim and potentially the vehicle. Goodyear says driving too long on a spare can lead to uneven wear and safety risks.",
+    cite: ["firestone", "goodyear", "michelin"],
+  },
+  {
+    title: "200 or 400 miles",
+    text: "None of the four tire makers on this page, Goodyear, Michelin, Firestone and Cooper, gives a compact spare a range anywhere near that. Toyota's manual says to use the compact spare temporarily and only in an emergency, and to replace it with a standard tire as soon as possible. Get the flat repaired or replaced before a long drive.",
+    cite: ["goodyear", "michelin", "firestone", "cooper", "toyota"],
+  },
+  {
+    title: "55 mph or faster",
+    text: "Not on a donut. Goodyear does not recommend going over 50 mph and says driving too fast can damage the spare and affect handling and braking. Michelin lists the risks at highway speeds: tire failure, reduced control and handling imbalance in emergency braking. Cooper's 55 mph figure is for its run-flat tires after air loss, not for a compact spare.",
+    cite: ["goodyear", "michelin", "cooper"],
+  },
+  {
+    title: "Four days or two weeks",
+    text: "Days do not reset the limit; miles do, so count every mile since the donut went on. A full-size matching spare is different: Goodyear says it can go farther but should not be treated as a permanent replacement, and NHTSA says not to use a full-size spare in place of worn tires except in an emergency such as a flat.",
+    cite: ["goodyear", "nhtsa"],
+  },
+  {
+    title: "Already past the limit?",
+    text: "Head to the nearest tire shop on local roads at 50 mph or less, not on to your hotel or home. Michelin's advice is to route yourself on surface roads when you can. If the spare shows cuts, cracks or bulges, NHTSA's signs of a tire to stop using, do not keep driving on it.",
+    cite: ["michelin", "nhtsa"],
   },
 ];
 
@@ -304,7 +346,7 @@ const noSpareSteps = [
   },
   {
     title: "Call and say there is no spare",
-    text: "You are not alone: AAA reported helping more than 450,000 members in one year who had a flat and no spare. Tell us on the call and we will help you figure out the fastest next step.",
+    text: "You are not alone: AAA reported helping more than 450,000 members in one year who had a flat and no spare. Tell us on the call and we will help you work out the right next step.",
     cite: ["aaa"] as SourceKey[],
   },
 ];
@@ -391,6 +433,16 @@ const faqs = [
       "No faster than 50 mph, unless the spare's own label gives a lower number. Goodyear and Michelin both put compact spares at 50 mph. Michelin adds: avoid highways where you can, and if you must use one, stay well under 50 mph in the right lane.",
   },
   {
+    question: "Can you drive 100 or 200 miles on a donut spare?",
+    answer:
+      "Not as a plan. Goodyear says compact spares are designed for about 50 to 70 miles, typically just far enough to reach a nearby service center, and Firestone's general advice is no more than 50 miles. Michelin says exceeding a spare's limits risks damage to the spare, the rim and potentially the vehicle. If you are already past 50 miles, go to the nearest tire shop on local roads.",
+  },
+  {
+    question: "Can I go 55 mph on a spare tire?",
+    answer:
+      "Not on a compact donut. Goodyear and Michelin both put the limit at 50 mph, and the spare's own sidewall may give a lower number. A full-size matching spare can be driven at normal speeds. The 55 mph figure in Cooper's guidance is for its run-flat tires after air loss, not for a donut.",
+  },
+  {
     question: "Can I drive on I-4 with a donut spare?",
     answer:
       "Avoid it. Florida's minimum speed on an interstate with four or more lanes is 40 mph, and 50 mph where the posted limit is 70. That leaves little or no room under a donut's 50 mph limit. Florida's slow-driving rule does allow reduced speed when it is necessary for safe operation, but the safer plan is to leave I-4 at the next exit and use local roads.",
@@ -398,7 +450,7 @@ const faqs = [
   {
     question: "Can I drive on a spare tire for a week?",
     answer:
-      "Not on a donut. The limit is miles, not days, and about 50 miles goes fast in Orlando traffic. Get the flat repaired or replaced right away. A full-size matching spare can be driven normally, but NHTSA says not to use it as a replacement for worn tires except in an emergency.",
+      "Not on a donut. The limit is miles, not days, so four days or two weeks of short trips count the same as one long drive: add up every mile since the donut went on. Get the flat repaired or replaced right away. A full-size matching spare can be driven normally, but NHTSA says not to use it as a replacement for worn tires except in an emergency.",
   },
   {
     question: "How long does a spare tire last if it is never used?",
@@ -413,7 +465,7 @@ const faqs = [
   {
     question: "What if my car or rental has no spare tire?",
     answer:
-      "Do not drive on the flat. If the car has an inflator kit and the damage is a small puncture in the tread, the kit may seal it for now. It will not fix a sidewall cut or a blowout. Otherwise, call RoadZone Plus at (407) 222-2739 and say there is no spare. We will help you figure out the fastest next step.",
+      "Do not drive on the flat. If the car has an inflator kit and the damage is a small puncture in the tread, the kit may seal it for now. It will not fix a sidewall cut or a blowout. Otherwise, call RoadZone Plus at (407) 222-2739 and say there is no spare. We will help you work out the right next step.",
   },
   {
     question: "Will RoadZone Plus put my spare on?",
@@ -464,7 +516,7 @@ export default function SpareTireDrivingLimitsPage() {
     "@id": `${absoluteUrl(path)}#article`,
     headline: title,
     description,
-    datePublished: updatedIso,
+    datePublished: publishedIso,
     dateModified: updatedIso,
     image: {
       "@type": "ImageObject",
@@ -671,6 +723,34 @@ export default function SpareTireDrivingLimitsPage() {
                 same size as the road tires and has no donut speed limit.
               </figcaption>
             </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="past-the-limit" className="section bg-road-black">
+        <div className="container">
+          <div className="max-w-3xl">
+            <div className="eyebrow">
+              <AlertTriangle aria-hidden="true" size={16} />
+              Past the limit
+            </div>
+            <h2 className="mt-5 text-4xl font-black text-white">
+              100, 200 or 400 miles on a donut? What the tire makers say.
+            </h2>
+            <p className="mt-5 text-base leading-8 text-white/66">
+              Drivers often ask how far past 50 miles or 50 mph a donut can be pushed. The
+              makers&apos; answer is the same each time: a compact spare is for reaching a
+              tire shop, not for the rest of the trip.
+            </p>
+          </div>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            {pastLimit.map((item) => (
+              <div key={item.title} className="card-solid p-6">
+                <h3 className="text-xl font-black text-white">{item.title}</h3>
+                <p className="mt-3 text-sm leading-6 text-white/66">{item.text}</p>
+                <SourceTags keys={item.cite} />
+              </div>
+            ))}
           </div>
         </div>
       </section>
