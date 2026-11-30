@@ -346,7 +346,7 @@ const noSpareSteps = [
   },
   {
     title: "Call and say there is no spare",
-    text: "You are not alone: AAA reported helping more than 450,000 members in one year who had a flat and no spare. Tell us on the call and we will help you figure out the fastest next step.",
+    text: "You are not alone: AAA reported helping more than 450,000 members in one year who had a flat and no spare. Tell us on the call and we will help you work out the right next step.",
     cite: ["aaa"] as SourceKey[],
   },
 ];
@@ -465,7 +465,7 @@ const faqs = [
   {
     question: "What if my car or rental has no spare tire?",
     answer:
-      "Do not drive on the flat. If the car has an inflator kit and the damage is a small puncture in the tread, the kit may seal it for now. It will not fix a sidewall cut or a blowout. Otherwise, call RoadZone Plus at (407) 222-2739 and say there is no spare. We will help you figure out the fastest next step.",
+      "Do not drive on the flat. If the car has an inflator kit and the damage is a small puncture in the tread, the kit may seal it for now. It will not fix a sidewall cut or a blowout. Otherwise, call RoadZone Plus at (407) 222-2739 and say there is no spare. We will help you work out the right next step.",
   },
   {
     question: "Will RoadZone Plus put my spare on?",
