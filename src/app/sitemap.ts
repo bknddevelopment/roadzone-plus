@@ -29,6 +29,7 @@ const rentalLockoutLastModified = new Date("2026-11-26T00:00:00.000Z");
 const flatTireI4LastModified = new Date("2026-11-26T00:00:00.000Z");
 const internationalDriveLastModified = new Date("2026-11-27T00:00:00.000Z");
 const carLockoutGuideLastModified = new Date("2026-11-29T00:00:00.000Z");
+const keyFobCostLastModified = new Date("2026-12-01T00:00:00.000Z");
 const areaLastModified: Record<string, Date> = {
   kissimmee: new Date("2026-11-22T00:00:00.000Z"),
   sanford: new Date("2026-11-22T00:00:00.000Z"),
@@ -61,6 +62,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/jump-start-cost-orlando",
     "/tire-change-cost-orlando",
     "/jump-start-service-kissimmee-fl",
+    "/key-fob-programming-cost-orlando",
     ...focusedPageList.map((page) => page.href),
   ].map((path) => ({
     url: `${site.url}${path}`,
@@ -101,7 +103,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
                                         ? internationalDriveLastModified
                                         : path === "/car-lockout-service-orlando"
                                           ? carLockoutGuideLastModified
-                                          : undefined,
+                                          : path === "/key-fob-programming-cost-orlando"
+                                            ? keyFobCostLastModified
+                                            : undefined,
     changeFrequency: "weekly" as const,
     priority: path === "" ? 1 : 0.8,
   }));

@@ -671,6 +671,13 @@ export default function CarLockoutCostPage() {
               >
                 car key replacement cost guide
               </Link>
+              . Have a new fob that needs pairing? See{" "}
+              <Link
+                href="/key-fob-programming-cost-orlando"
+                className="font-black text-white underline decoration-road-red/60 underline-offset-2 hover:text-red-200"
+              >
+                what it costs to program a key fob
+              </Link>
               .
             </p>
           </div>
